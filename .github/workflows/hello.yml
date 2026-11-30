@@ -1,0 +1,13 @@
+name: Lab 1 Hello Pipeline
+
+on: [push]
+
+jobs:
+  first-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print greeting
+        run: echo "Hello from my very first CI pipeline!"
+
+      - name: Check runner system info
+        run: uname -a
